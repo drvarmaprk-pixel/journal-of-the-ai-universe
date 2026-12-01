@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 89,
+ "count": 87,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -85,46 +85,6 @@
    "months": [
     "2026-11",
     "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "dates": "27–29 Nov 2026",
-   "name": "Factory Automation Expo 2026",
-   "url": "https://www.factoryautomationexpo.com/",
-   "city": "Pune (PIECC, Moshi)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "Factory Automation Expo",
-   "note": "Robotics, AI, IoT and smart-manufacturing solutions.",
-   "project": "14",
-   "project_name": "AI Manufacturing",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-11"
-   ]
-  },
-  {
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "dates": "27–29 Nov 2026",
-   "name": "LEVEL UP Sports Tech Innovation Expo 2026",
-   "url": "https://gludo.org/en/events/1312-levelupsportstech",
-   "city": "Dubai Harbour",
-   "country": "United Arab Emirates",
-   "region": "Middle East",
-   "format": "in-person",
-   "organiser": "Gludo",
-   "note": "Athlete performance tech, AI, smart stadiums and fan engagement.",
-   "project": "20",
-   "project_name": "AI Sports & Fitness",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11"
    ]
   },
   {
