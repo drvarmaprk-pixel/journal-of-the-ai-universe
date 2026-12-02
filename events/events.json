@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 87,
+ "count": 80,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -110,111 +110,6 @@
   },
   {
    "start": "2026-11-30",
-   "end": "2026-12-01",
-   "dates": "30 Nov – 1 Dec 2026",
-   "name": "Agentic AI and Foundation Models Workshop",
-   "url": "https://www.itwm.fraunhofer.de/en/fairs_events/2026/2026_11_30_workshop_agentic_ai_foundation_models_en.html",
-   "city": "Kaiserslautern",
-   "country": "Germany",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "Fraunhofer ITWM",
-   "note": "Register by 16 Nov.",
-   "project": "37",
-   "project_name": "AI Foundation Models & Assistants",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-30",
-   "end": "2026-12-01",
-   "dates": "30 Nov – 1 Dec 2026",
-   "name": "AI Dev 26 NYC",
-   "url": "https://ai-dev.deeplearning.ai/",
-   "city": "New York (Chelsea Piers)",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "DeepLearning.AI",
-   "note": "Developer conference on building with AI.",
-   "project": "38",
-   "project_name": "AI Coding & Developer Tools",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-30",
-   "end": "2026-12-01",
-   "dates": "30 Nov – 1 Dec 2026",
-   "name": "AI4BCI 2026 – AI for Brain–Computer Interface",
-   "url": "https://www.ai4bci.com/",
-   "city": "Manchester (University of Manchester)",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "AI4BCI",
-   "note": "First international symposium on AI for BCI.",
-   "project": "33",
-   "project_name": "AI Neuroscience",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-30",
-   "end": "2026-12-01",
-   "dates": "30 Nov – 1 Dec 2026",
-   "name": "Tech for Retail 2026",
-   "url": "https://www.techforretail.com/en",
-   "city": "Paris (Paris Expo Porte de Versailles)",
-   "country": "France",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "Tech for Retail",
-   "note": "European retail show; how agentic AI transforms head offices and stores.",
-   "project": "07",
-   "project_name": "AI Commerce",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-30",
-   "end": "2026-12-01",
-   "dates": "30 Nov – 1 Dec 2026",
-   "name": "The Future of Sustainable Computing",
-   "url": "https://thefutureofsuscomp2026.h-its.org/",
-   "city": "Heidelberg",
-   "country": "Germany",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "HITS",
-   "note": "Symposium on sustainable computing and AI.",
-   "project": "34",
-   "project_name": "AI Environment",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-30",
    "end": "2026-12-02",
    "dates": "30 Nov – 2 Dec 2026",
    "name": "ALTA 2026",
@@ -315,46 +210,6 @@
    "cardiology": false,
    "months": [
     "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "dates": "1 Dec 2026",
-   "name": "AMIW 2026 – Asian Music Intelligence Workshop",
-   "url": "https://amiw.kthrlab.jp/amiw2026",
-   "city": "Melbourne (ACML 2026 satellite)",
-   "country": "Australia",
-   "region": "Asia-Pacific",
-   "format": "in-person",
-   "organiser": "AMIW",
-   "note": "Music and machine learning, including music generation.",
-   "project": "23",
-   "project_name": "AI Music & Arts",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "dates": "1 Dec 2026",
-   "name": "Generative AI Summit London",
-   "url": "https://world.aiacceleratorinstitute.com/location/london/generativeaisummit",
-   "city": "London (InterContinental O2)",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "AI Accelerator Institute",
-   "note": "Applied-AI builders and executives.",
-   "project": "37",
-   "project_name": "AI Foundation Models & Assistants",
-   "india": false,
-   "cardiology": false,
-   "months": [
     "2026-12"
    ]
   },
