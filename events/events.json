@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 80,
+ "count": 71,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -17,27 +17,6 @@
    "note": "Sessions on 3 Nov and 8 Dec (PST listing).",
    "project": "17",
    "project_name": "AI Psychology",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-18",
-   "end": "2026-12-02",
-   "dates": "18 Nov – 2 Dec 2026",
-   "name": "CCAT International 2026",
-   "url": "https://www.ccat.org.au/ccat-international",
-   "city": "Online (2 Dec hybrid, Melbourne)",
-   "country": "Australia",
-   "region": "Asia-Pacific",
-   "format": "hybrid",
-   "organiser": "Centre for Connected & Automated Transport",
-   "note": "Three online events on 18 Nov, 25 Nov and 2 Dec.",
-   "project": "13",
-   "project_name": "AI Transportation",
    "india": false,
    "cardiology": false,
    "months": [
@@ -110,48 +89,6 @@
   },
   {
    "start": "2026-11-30",
-   "end": "2026-12-02",
-   "dates": "30 Nov – 2 Dec 2026",
-   "name": "ALTA 2026",
-   "url": "https://alta2026.alta.asn.au/calls/papers",
-   "city": "Melbourne",
-   "country": "Australia",
-   "region": "Asia-Pacific",
-   "format": "in-person",
-   "organiser": "Australasian Language Technology Association",
-   "note": "Tutorials 30 Nov; main conference 1–2 Dec.",
-   "project": "25",
-   "project_name": "AI Languages & Translation",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-30",
-   "end": "2026-12-02",
-   "dates": "30 Nov – 2 Dec 2026",
-   "name": "XR Kaigi 2026",
-   "url": "https://www.moguravr.com/the-latest-ai-and-smart-glasses-case-studies-will-be-showcased-at-xr-kaigi-2026-japans-largest-conference-held-from-november-30th-to-december-2nd/",
-   "city": "Tokyo (Port City Takeshiba)",
-   "country": "Japan",
-   "region": "Asia-Pacific",
-   "format": "in-person",
-   "organiser": "Mogura",
-   "note": "Japan's largest XR conference, featuring AI and smart-glasses case studies.",
-   "project": "41",
-   "project_name": "AI Consumer Devices & Wearables",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-30",
    "end": "2026-12-03",
    "dates": "30 Nov – 3 Dec 2026",
    "name": "NVIDIA GTC Washington, D.C.",
@@ -215,106 +152,6 @@
   },
   {
    "start": "2026-12-01",
-   "end": "2026-12-02",
-   "dates": "1–2 Dec 2026",
-   "name": "Artificial Intelligence in Education Conference",
-   "url": "https://www.magnapubs.com/ai-in-education-conference/",
-   "city": "Online",
-   "country": "",
-   "region": "",
-   "format": "online",
-   "organiser": "Magna Publications (The Teaching Professor)",
-   "note": "Virtual conference; on demand until 2 Mar 2027.",
-   "project": "18",
-   "project_name": "AI Education",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "dates": "1–2 Dec 2026",
-   "name": "FinTech Connect 2026",
-   "url": "https://www.fintechconnect.com/",
-   "city": "London (ExCeL)",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "FinTech Connect",
-   "note": "Includes an Applied AI in Finance track.",
-   "project": "05",
-   "project_name": "AI Finance",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "dates": "1–2 Dec 2026",
-   "name": "Humanoids Summit Silicon Valley",
-   "url": "https://humanoidssummit.com/",
-   "city": "Silicon Valley",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "Humanoids Summit",
-   "note": "Sixth summit for humanoid and physical-AI builders and researchers.",
-   "project": "11",
-   "project_name": "AI Robotics",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "dates": "1–2 Dec 2026",
-   "name": "Legal AI London",
-   "url": "https://www.insidelegalai.com/events/legal-ai-london",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "Inside Practice",
-   "note": "Responsible AI, governance and scale in law firms and in-house teams.",
-   "project": "06",
-   "project_name": "AI Law & Investigation",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "dates": "1–2 Dec 2026",
-   "name": "MERe AI 2026 – Machine Ethics and Reasoning in AI",
-   "url": "https://mere-ai-workshop.com/",
-   "city": "Toronto (Vector Institute); day 1 streamed",
-   "country": "Canada",
-   "region": "North America",
-   "format": "hybrid",
-   "organiser": "MERe AI workshop",
-   "note": "Second workshop on machine ethics and moral reasoning.",
-   "project": "45",
-   "project_name": "AI Ethics & Safety",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-01",
    "end": "2026-12-04",
    "dates": "1–4 Dec 2026",
    "name": "InGARSS 2026",
@@ -347,26 +184,6 @@
    "note": "7th workshop on ML for EEG.",
    "project": "33",
    "project_name": "AI Neuroscience",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "dates": "2 Dec 2026",
-   "name": "The Ethics of AI in Therapy",
-   "url": "https://www.pesi.com/item/the-ethics-ai-therapy-177503/",
-   "city": "Online (live webinar)",
-   "country": "",
-   "region": "",
-   "format": "online",
-   "organiser": "PESI",
-   "note": "Latest guidelines and best practices for clinicians.",
-   "project": "17",
-   "project_name": "AI Psychology",
    "india": false,
    "cardiology": false,
    "months": [
