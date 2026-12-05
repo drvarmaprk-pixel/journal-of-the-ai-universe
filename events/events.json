@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 71,
+ "count": 64,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -60,48 +60,6 @@
    "project": "38",
    "project_name": "AI Coding & Developer Tools",
    "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-29",
-   "end": "2026-12-03",
-   "dates": "29 Nov – 3 Dec 2026",
-   "name": "RSNA 2026",
-   "url": "https://www.rsna.org/news/2026/october/rsna-2026-technical-exhibits",
-   "city": "Chicago (McCormick Place)",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "Radiological Society of North America",
-   "note": "Annual meeting with an AI Showcase of AI-powered imaging solutions.",
-   "project": "04",
-   "project_name": "AI Healthcare",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-11-30",
-   "end": "2026-12-03",
-   "dates": "30 Nov – 3 Dec 2026",
-   "name": "NVIDIA GTC Washington, D.C.",
-   "url": "https://www.nvidia.com/gtc/dc/",
-   "city": "Washington, D.C.",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "NVIDIA",
-   "note": "Workshops 30 Nov; conference & expo 1–3 Dec; keynote 1 Dec.",
-   "project": "37",
-   "project_name": "AI Foundation Models & Assistants",
-   "india": false,
    "cardiology": false,
    "months": [
     "2026-11",
@@ -192,66 +150,6 @@
   },
   {
    "start": "2026-12-02",
-   "end": "2026-12-03",
-   "dates": "2–3 Dec 2026",
-   "name": "DefenseTech Week 2026",
-   "url": "https://defensetech-week.com/",
-   "city": "Tel Aviv University",
-   "country": "Israel",
-   "region": "Middle East",
-   "format": "in-person",
-   "organiser": "Blavatnik ICRC, Tel Aviv University",
-   "note": "Autonomous systems and AI-driven warfare, defence start-ups.",
-   "project": "03",
-   "project_name": "AI Defence",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "dates": "2–3 Dec 2026",
-   "name": "TiEcon Delhi 2026",
-   "url": "https://www.tiecon-delhi.in/",
-   "city": "New Delhi (India Habitat Centre)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "TiE Delhi-NCR",
-   "note": "Founders and investors on sovereign tech, consumer scale and AI.",
-   "project": "47",
-   "project_name": "AI Startups & Investment",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "dates": "2–3 Dec 2026",
-   "name": "Uncrewed & Autonomous Systems 2026",
-   "url": "https://www.asdevents.com/event.asp?id=26180",
-   "city": "London (Novotel West)",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "ASDEvents",
-   "note": "UGVs, UAS, robotics, counter-drone and AI-enabled capability.",
-   "project": "03",
-   "project_name": "AI Defence",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-02",
    "end": "2026-12-04",
    "dates": "2–4 Dec 2026",
    "name": "AVAR 2026 Cyber Security Conference",
@@ -284,46 +182,6 @@
    "note": "Agentic AI to decode the Milky Way with Gaia DR4.",
    "project": "31",
    "project_name": "AI Space & Cosmos",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "dates": "3 Dec 2026",
-   "name": "ET AI Data Center Masterclass",
-   "url": "https://masterclass.economictimes.indiatimes.com/ai-data-center-masterclass",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "ET Masterclass (Economic Times)",
-   "note": "In-person masterclass on AI data-centre infrastructure.",
-   "project": "39",
-   "project_name": "AI Cloud & Data Centres",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "dates": "3 Dec 2026",
-   "name": "Future of Defense Command & AI Summit – US Edition",
-   "url": "https://groupfuturistaevent.com/FODCAI2026/",
-   "city": "Online",
-   "country": "",
-   "region": "",
-   "format": "online",
-   "organiser": "Group Futurista",
-   "note": "Free virtual summit on AI in command, wargaming and decision support (10:00 ET).",
-   "project": "03",
-   "project_name": "AI Defence",
    "india": false,
    "cardiology": false,
    "months": [
