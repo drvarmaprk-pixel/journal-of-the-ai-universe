@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 57,
+ "count": 52,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -46,67 +46,6 @@
    ]
   },
   {
-   "start": "2026-11-21",
-   "end": "2026-12-05",
-   "dates": "21 Nov – 5 Dec 2026",
-   "name": "DevSparks 2026 – Coimbatore (21 Nov) & Delhi (5 Dec)",
-   "url": "https://devsparks.yourstory.com/",
-   "city": "Coimbatore; Delhi",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "YourStory",
-   "note": "Coding agents, agentic AI and GenAI developer tools.",
-   "project": "38",
-   "project_name": "AI Coding & Developer Tools",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-03",
-   "end": "2026-12-05",
-   "dates": "3–5 Dec 2026",
-   "name": "AgroTech 2026",
-   "url": "https://globalagrotech.in/pdf/AgroTech%202026.pdf",
-   "city": "Lucknow (ICAR-IISR)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "Indian Chamber of Food and Agriculture (ICFA)",
-   "note": "25th edition; themes include Digital Agriculture and AI Solutions, ICT, AI & Extension.",
-   "project": "02",
-   "project_name": "AI Agriculture",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-03",
-   "end": "2026-12-05",
-   "dates": "3–5 Dec 2026",
-   "name": "CARE Conference 2026",
-   "url": "https://iitr.ac.in/care-ai2026/program.html",
-   "city": "Roorkee (IIT Roorkee)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "IIT Roorkee",
-   "note": "AI research conference with mentoring workshop and AI challenge.",
-   "project": "30",
-   "project_name": "AI Research & Innovation",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
    "start": "2026-12-03",
    "end": "2026-12-06",
    "dates": "3–6 Dec 2026",
@@ -140,46 +79,6 @@
    "note": "3rd international library conference on AI and heritage.",
    "project": "22",
    "project_name": "AI Mythology",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "dates": "5 Dec 2026",
-   "name": "GenTO Film Festival",
-   "url": "https://www.gento.ca/festival",
-   "city": "Toronto (Innis Town Hall)",
-   "country": "Canada",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "GenTO",
-   "note": "Inaugural edition: short films, panels, demos and awards for AI-era cinema.",
-   "project": "01",
-   "project_name": "AI Filmmaking",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "dates": "5 Dec 2026",
-   "name": "JIFF 1st World AI Cinema Competition – final entry deadline",
-   "url": "https://www.jiffindia.org/",
-   "city": "Jaipur",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "Jaipur International Film Festival (JIFF)",
-   "note": "Final submission deadline (extended deadline 15 Nov); JIFF runs 8–12 Jan 2027.",
-   "project": "01",
-   "project_name": "AI Filmmaking",
    "india": true,
    "cardiology": false,
    "months": [
