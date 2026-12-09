@@ -1,29 +1,8 @@
 {
  "week": "2026-10-19",
- "count": 47,
+ "count": 42,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
-  {
-   "start": "2026-11-03",
-   "end": "2026-12-08",
-   "dates": "3 Nov – 8 Dec 2026",
-   "name": "AI and Psychological Practice webinar series",
-   "url": "https://events.humanitix.com/ai-and-psychological-practice-webinar-series",
-   "city": "Online",
-   "country": "",
-   "region": "",
-   "format": "online",
-   "organiser": "NZCCP Wellington branch",
-   "note": "Sessions on 3 Nov and 8 Dec (PST listing).",
-   "project": "17",
-   "project_name": "AI Psychology",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
   {
    "start": "2026-11-18",
    "end": "2026-12-16",
@@ -59,46 +38,6 @@
    "note": "40th flagship machine-learning conference.",
    "project": "30",
    "project_name": "AI Research & Innovation",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "dates": "7–8 Dec 2026",
-   "name": "New Friends 2026 – Social Robotics & HRI",
-   "url": "https://newfriends2026.org/",
-   "city": "Chennai",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "PAIR Labs, Bharath Institute of Higher Education and Research",
-   "note": "International conference on social robotics and human–robot interaction.",
-   "project": "11",
-   "project_name": "AI Robotics",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "dates": "7–8 Dec 2026",
-   "name": "On-Device AI Builders Hackathon",
-   "url": "https://luma.com/41hfiu79",
-   "city": "New York (NYU)",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "LM Studio with Snapdragon & Microsoft",
-   "note": "Local-LLM building on Snapdragon AI PCs.",
-   "project": "41",
-   "project_name": "AI Consumer Devices & Wearables",
    "india": false,
    "cardiology": false,
    "months": [
@@ -200,46 +139,6 @@
    "project": "01",
    "project_name": "AI Filmmaking",
    "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "dates": "8 Dec 2026",
-   "name": "AI Ethics in Action: Real-World Clinical Decisions",
-   "url": "https://www.theferentzinstitute.com/trainings/new-ai-ethics-in-action-real-world-clinical-decisions-fall-2026",
-   "city": "Online (Zoom)",
-   "country": "",
-   "region": "",
-   "format": "online",
-   "organiser": "The Ferentz Institute",
-   "note": "Clinical ethics training, 8:45 am–12 pm ET.",
-   "project": "17",
-   "project_name": "AI Psychology",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "dates": "8 Dec 2026",
-   "name": "Black Hat Europe 2026 – AI Security Summit",
-   "url": "https://blackhat.com/europe/ai-summit.html",
-   "city": "London (ExCeL)",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "Black Hat",
-   "note": "One-day AI security summit within Black Hat Europe (7–10 Dec).",
-   "project": "42",
-   "project_name": "AI Cybersecurity",
-   "india": false,
    "cardiology": false,
    "months": [
     "2026-12"
