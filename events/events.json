@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 42,
+ "count": 38,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -38,66 +38,6 @@
    "note": "40th flagship machine-learning conference.",
    "project": "30",
    "project_name": "AI Research & Innovation",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "dates": "7–9 Dec 2026",
-   "name": "IEEE-RAS Humanoids 2026",
-   "url": "https://www.ieee-ras.org/event/2026-ieee-ras-25th-international-conference-on-humanoid-robots-humanoids-68892/",
-   "city": "Santa Clara, California",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "IEEE Robotics and Automation Society",
-   "note": "25th International Conference on Humanoid Robots.",
-   "project": "11",
-   "project_name": "AI Robotics",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "dates": "7–9 Dec 2026",
-   "name": "T-AIFF 2026 – Türkiye International AI Film Festival",
-   "url": "https://www.aitff.com/",
-   "city": "Istanbul",
-   "country": "Türkiye",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "T-AIFF",
-   "note": "3rd edition; film submissions via FilmFreeway until 1 Nov.",
-   "project": "01",
-   "project_name": "AI Filmmaking",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "dates": "7–9 Dec 2026",
-   "name": "UnitedXR Europe 2026",
-   "url": "https://unitedxr.eu/about-us",
-   "city": "Brussels",
-   "country": "Belgium",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "UnitedXR",
-   "note": "XR conference and expo, from AI infrastructure to AR cloud and optics.",
-   "project": "29",
-   "project_name": "AI Gaming & Immersive Worlds",
    "india": false,
    "cardiology": false,
    "months": [
@@ -198,26 +138,6 @@
    "note": "Translation technology, MT and LLMs.",
    "project": "25",
    "project_name": "AI Languages & Translation",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "dates": "9 Dec 2026",
-   "name": "Financial Services AI Security Forum",
-   "url": "https://events.thecyberfinanceforum.com/ai-finance",
-   "city": "New York (Hilton Midtown)",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "The Cyber Finance Forum",
-   "note": "Trust, risk and resilience in the age of AI.",
-   "project": "05",
-   "project_name": "AI Finance",
    "india": false,
    "cardiology": false,
    "months": [
