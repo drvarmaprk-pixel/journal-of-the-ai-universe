@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 38,
+ "count": 31,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -85,106 +85,6 @@
    ]
   },
   {
-   "start": "2026-12-08",
-   "end": "2026-12-10",
-   "dates": "8–10 Dec 2026",
-   "name": "MORS Emerging Techniques Forum 2026",
-   "url": "https://www.mors.org/events/workshops/etf-2026",
-   "city": "Arlington, VA",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "Military Operations Research Society",
-   "note": "Theme: AI for the operations research community.",
-   "project": "03",
-   "project_name": "AI Defence",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-08",
-   "end": "2026-12-10",
-   "dates": "8–10 Dec 2026",
-   "name": "Q2B26 Chicago Quantum Technologies Conference",
-   "url": "https://q2b.qcware.com/conference/2026-chicago",
-   "city": "Chicago (Marriott)",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "QC Ware",
-   "note": "Quantum industry conference; case studies due 6 Nov.",
-   "project": "35",
-   "project_name": "AI Quantum Computing",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-08",
-   "end": "2026-12-10",
-   "dates": "8–10 Dec 2026",
-   "name": "TC47 – Translating and the Computer",
-   "url": "https://asling.org/tc47/",
-   "city": "Luxembourg",
-   "country": "Luxembourg",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "AsLing",
-   "note": "Translation technology, MT and LLMs.",
-   "project": "25",
-   "project_name": "AI Languages & Translation",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "dates": "9–10 Dec 2026",
-   "name": "HoT Europe 2026 – Hotel Operations & Technology",
-   "url": "https://pgsolx.com/HoT-Europe/4th/",
-   "city": "Barcelona",
-   "country": "Spain",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "PG Solutions",
-   "note": "Automation and AI-driven guest experiences in hotels.",
-   "project": "27",
-   "project_name": "AI Travel & Hospitality",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "dates": "9–10 Dec 2026",
-   "name": "The AI Summit New York 2026",
-   "url": "https://newyork.theaisummit.com/",
-   "city": "New York (Javits Center)",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "The AI Summit",
-   "note": "Turning AI ambition into real-world impact.",
-   "project": "50",
-   "project_name": "AI Future Frontiers",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
    "start": "2026-12-09",
    "end": "2026-12-11",
    "dates": "9–11 Dec 2026",
@@ -259,46 +159,6 @@
    "project": "36",
    "project_name": "AI Semiconductors",
    "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "dates": "10 Dec 2026",
-   "name": "ET EDNXT Chennai",
-   "url": "https://education.economictimes.indiatimes.com/ednxt-chennai",
-   "city": "Chennai (Hilton)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "ET Education",
-   "note": "10th edition of the AI-and-education conference series.",
-   "project": "18",
-   "project_name": "AI Education",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "dates": "10 Dec 2026",
-   "name": "Molsoft India UGM – ACCDD 2026",
-   "url": "https://www.adventinformatics.com/molsoft-india-ugm-accdd-2026/",
-   "city": "Bengaluru",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "Advent Informatics / Molsoft",
-   "note": "Computational drug discovery with AI/ML experts.",
-   "project": "32",
-   "project_name": "AI Biotechnology",
-   "india": true,
    "cardiology": false,
    "months": [
     "2026-12"
