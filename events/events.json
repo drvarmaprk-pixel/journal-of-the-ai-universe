@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 31,
+ "count": 25,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -79,126 +79,6 @@
    "project": "01",
    "project_name": "AI Filmmaking",
    "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "dates": "9–11 Dec 2026",
-   "name": "Auto EV Bharat 2026",
-   "url": "https://www.autoevbharat.com/",
-   "city": "Bengaluru (KTPO, Whitefield)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "Auto EV Bharat",
-   "note": "Automotive and EV tech expo, from AI to electrification.",
-   "project": "13",
-   "project_name": "AI Transportation",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "dates": "9–11 Dec 2026",
-   "name": "Automation Expo North 2026",
-   "url": "https://www.industrialautomationindia.in/automation-expo-north-2026",
-   "city": "New Delhi (Pragati Maidan)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "Industrial Automation India",
-   "note": "Industrial AI, IIoT and connected operations.",
-   "project": "14",
-   "project_name": "AI Manufacturing",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "dates": "9–11 Dec 2026",
-   "name": "IEEE STAR 2026",
-   "url": "https://ieee-star.org/",
-   "city": "Rovereto, Italy",
-   "country": "Italy",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "IEEE",
-   "note": "Sport technology and research, including AI for sport.",
-   "project": "20",
-   "project_name": "AI Sports & Fitness",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "dates": "9–11 Dec 2026",
-   "name": "SEMICON Japan 2026",
-   "url": "https://www.semiconjapan.org/en",
-   "city": "Tokyo (Tokyo Big Sight)",
-   "country": "Japan",
-   "region": "Asia-Pacific",
-   "format": "in-person",
-   "organiser": "SEMI",
-   "note": "Semiconductor exhibition with AI × humanoids showcase.",
-   "project": "36",
-   "project_name": "AI Semiconductors",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "dates": "10–11 Dec 2026",
-   "name": "AI Governance & Liability Conference",
-   "url": "https://law.nus.edu.sg/trail/trailaidec2026-home/",
-   "city": "Singapore (NUS Law)",
-   "country": "Singapore",
-   "region": "Asia-Pacific",
-   "format": "in-person",
-   "organiser": "NUS Centre for TRAIL",
-   "note": "Technology, law and AI liability.",
-   "project": "43",
-   "project_name": "AI Governance",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "dates": "11 Dec 2026",
-   "name": "Tackling Climate Change with Machine Learning (NeurIPS workshop)",
-   "url": "https://www.climatechange.ai/events/neurips2026",
-   "city": "Sydney",
-   "country": "Australia",
-   "region": "Asia-Pacific",
-   "format": "in-person",
-   "organiser": "Climate Change AI",
-   "note": "NeurIPS 2026 workshop.",
-   "project": "34",
-   "project_name": "AI Environment",
-   "india": false,
    "cardiology": false,
    "months": [
     "2026-12"
