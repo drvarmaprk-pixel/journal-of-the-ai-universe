@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 25,
+ "count": 21,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -21,26 +21,6 @@
    "cardiology": false,
    "months": [
     "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-06",
-   "end": "2026-12-12",
-   "dates": "6–12 Dec 2026",
-   "name": "NeurIPS 2026",
-   "url": "https://neurips.cc/Conferences/2026",
-   "city": "Sydney (ICC); satellites in Atlanta & Paris 9–13 Dec",
-   "country": "Australia",
-   "region": "Asia-Pacific",
-   "format": "in-person",
-   "organiser": "NeurIPS Foundation",
-   "note": "40th flagship machine-learning conference.",
-   "project": "30",
-   "project_name": "AI Research & Innovation",
-   "india": false,
-   "cardiology": false,
-   "months": [
     "2026-12"
    ]
   },
@@ -79,66 +59,6 @@
    "project": "01",
    "project_name": "AI Filmmaking",
    "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "dates": "11–12 Dec 2026",
-   "name": "NIELIT Bio-AI Conclave 2026",
-   "url": "https://nielitbioai.org/",
-   "city": "Guwahati (Gauhati University)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "NIELIT",
-   "note": "India's Bio-AI roadmap; workshops on 10 Dec.",
-   "project": "32",
-   "project_name": "AI Biotechnology",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "dates": "12 Dec 2026",
-   "name": "AI & Science: Evolution or Extinction? (NeurIPS workshop)",
-   "url": "https://aiscik.github.io/",
-   "city": "Atlanta (NeurIPS satellite)",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "AISCIK workshop organisers",
-   "note": "Safety, alignment and evaluation for AI in science.",
-   "project": "48",
-   "project_name": "AI AGI & ASI",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "dates": "12 Dec 2026",
-   "name": "REO-2 – Representation Learning for Earth Observation (NeurIPS workshop)",
-   "url": "https://reo-workshop.org/2026",
-   "city": "Paris (NeurIPS satellite)",
-   "country": "France",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "REO workshop organisers",
-   "note": "EO foundation models and multimodal satellite data.",
-   "project": "31",
-   "project_name": "AI Space & Cosmos",
-   "india": false,
    "cardiology": false,
    "months": [
     "2026-12"
