@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 21,
+ "count": 18,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -21,66 +21,6 @@
    "cardiology": false,
    "months": [
     "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-07",
-   "end": "2026-12-13",
-   "dates": "7–13 Dec 2026",
-   "name": "Computer Science Education Week 2026",
-   "url": "https://www.csedweek.org/about",
-   "city": "Worldwide",
-   "country": "",
-   "region": "",
-   "format": "various",
-   "organiser": "CSEdWeek",
-   "note": "Theme: how CS powers AI innovation.",
-   "project": "15",
-   "project_name": "AI Kids",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-07",
-   "end": "2026-12-13",
-   "dates": "7–13 Dec 2026",
-   "name": "IndiaJoy AI Film Festival & AI Conclave",
-   "url": "https://indiajoy.in/events/ai-film-festival",
-   "city": "Hyderabad (Bharat Future City)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "IndiaJoy",
-   "note": "Week-long festival and conference on AI in film, part of IndiaJoy.",
-   "project": "01",
-   "project_name": "AI Filmmaking",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "dates": "12–13 Dec 2026",
-   "name": "AI Horizons Forum",
-   "url": "https://www.aihorizonsforum.org/",
-   "city": "San Francisco (Marriott Marquis)",
-   "country": "United States",
-   "region": "North America",
-   "format": "in-person",
-   "organiser": "AI Horizons Forum",
-   "note": "Coordinating people working on transformative AI (by application).",
-   "project": "48",
-   "project_name": "AI AGI & ASI",
-   "india": false,
-   "cardiology": false,
-   "months": [
     "2026-12"
    ]
   },
