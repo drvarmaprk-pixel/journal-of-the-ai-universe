@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 18,
+ "count": 14,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -21,26 +21,6 @@
    "cardiology": false,
    "months": [
     "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "dates": "13–15 Dec 2026",
-   "name": "ICAST 2026 – Advanced Semiconductor Technologies",
-   "url": "https://kanchiuniv.ac.in/icast2026/",
-   "city": "Chennai (ICSR Building, IIT Madras)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "SCSVMV (Kanchi University) with IIT Madras",
-   "note": "Themes include AI and sustainable chip making; abstracts due 25 Oct.",
-   "project": "36",
-   "project_name": "AI Semiconductors",
-   "india": true,
-   "cardiology": false,
-   "months": [
     "2026-12"
    ]
   },
@@ -79,66 +59,6 @@
    "project": "35",
    "project_name": "AI Quantum Computing",
    "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "dates": "14–15 Dec 2026",
-   "name": "AI in Sport (short programme)",
-   "url": "https://aists.org/artificial-intelligence-in-sport/",
-   "city": "Lausanne",
-   "country": "Switzerland",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "AISTS",
-   "note": "Two-day course on responsible AI adoption in sport; CHF 1,400.",
-   "project": "20",
-   "project_name": "AI Sports & Fitness",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "dates": "14–15 Dec 2026",
-   "name": "Cardiology Update London 2026",
-   "url": "https://www.neu.prod.zhh.ch/en/agenda/cardiology-update-london-2026",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "Zurich Heart House",
-   "note": "Includes 'AI in Cardiovascular Medicine': AI stethoscopes, AI-ECG and HF management with AI.",
-   "project": "04",
-   "project_name": "AI Healthcare",
-   "india": false,
-   "cardiology": true,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "dates": "14–15 Dec 2026",
-   "name": "TiE Global Summit 2026 – The Next Decade",
-   "url": "https://tieglobalsummit.org/",
-   "city": "Indore",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "TiE Global",
-   "note": "Arenas on applied AI, agentic workflows and capital.",
-   "project": "47",
-   "project_name": "AI Startups & Investment",
-   "india": true,
    "cardiology": false,
    "months": [
     "2026-12"
