@@ -1,69 +1,8 @@
 {
  "week": "2026-10-19",
- "count": 14,
+ "count": 10,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
-  {
-   "start": "2026-11-18",
-   "end": "2026-12-16",
-   "dates": "18 Nov – 16 Dec 2026",
-   "name": "AI in Adult Social Care – Digital Communities of Practice webinars",
-   "url": "https://www.scie.org.uk/digital-communities-of-practice/",
-   "city": "Online",
-   "country": "",
-   "region": "",
-   "format": "online",
-   "organiser": "SCIE (Social Care Institute for Excellence)",
-   "note": "Free monthly webinars on 18 Nov and 16 Dec.",
-   "project": "16",
-   "project_name": "AI Geriatric",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-11",
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-13",
-   "end": "2026-12-16",
-   "dates": "13–16 Dec 2026",
-   "name": "CODS-COMAD 2026",
-   "url": "https://ikdd.acm.org/cods-2026/",
-   "city": "Gandhinagar (DA-IICT)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "ACM India (IKDD)",
-   "note": "Joint data science and data management conference.",
-   "project": "30",
-   "project_name": "AI Research & Innovation",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-13",
-   "end": "2026-12-16",
-   "dates": "13–16 Dec 2026",
-   "name": "IEEE QAI 2026 – Quantum Artificial Intelligence",
-   "url": "https://www.nottingham.ac.uk/computerscience/events/the-second-ieee-international-conference-on-quantum-artificial-intelligence-qai-come-to-nottingham.aspx",
-   "city": "Nottingham",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "IEEE / Nottingham Trent University",
-   "note": "Second international conference on quantum AI.",
-   "project": "35",
-   "project_name": "AI Quantum Computing",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
   {
    "start": "2026-12-14",
    "end": "2026-12-18",
@@ -99,26 +38,6 @@
    "project": "45",
    "project_name": "AI Ethics & Safety",
    "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-15",
-   "end": "2026-12-16",
-   "dates": "15–16 Dec 2026",
-   "name": "Techfest IIT Bombay: Artificial Intelligence Workshop",
-   "url": "https://techfest.org/workshops/artificial-intelligence",
-   "city": "Mumbai (IIT Bombay)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "Techfest, IIT Bombay",
-   "note": "Two-day AI workshop; register by 6 Dec.",
-   "project": "18",
-   "project_name": "AI Education",
-   "india": true,
    "cardiology": false,
    "months": [
     "2026-12"
