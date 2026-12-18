@@ -1,6 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 10,
+ "count": 9,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
   {
@@ -37,26 +37,6 @@
    "note": "UN institute's advanced course on responsible AI.",
    "project": "45",
    "project_name": "AI Ethics & Safety",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-15",
-   "end": "2026-12-17",
-   "dates": "15–17 Dec 2026",
-   "name": "Generative Art 2026",
-   "url": "https://generativeart.com/",
-   "city": "Cagliari (University Library)",
-   "country": "Italy",
-   "region": "Europe",
-   "format": "in-person",
-   "organiser": "Generative Art conference",
-   "note": "Theme: Generative Art & AI uniqueness.",
-   "project": "23",
-   "project_name": "AI Music & Arts",
    "india": false,
    "cardiology": false,
    "months": [
