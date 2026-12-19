@@ -1,48 +1,8 @@
 {
  "week": "2026-10-19",
- "count": 9,
+ "count": 7,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
-  {
-   "start": "2026-12-14",
-   "end": "2026-12-18",
-   "dates": "14–18 Dec 2026",
-   "name": "WADLA 5.0 – Workshop on Advances in Deep Learning and Applications",
-   "url": "https://www.wadla.in/",
-   "city": "Prayagraj (IIIT Allahabad)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "IIIT Allahabad",
-   "note": "Five-day research workshop with hands-on deep-learning sessions.",
-   "project": "18",
-   "project_name": "AI Education",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-14",
-   "end": "2026-12-18",
-   "dates": "14–18 Dec 2026",
-   "name": "Winter School on AI, Ethics and Human Rights",
-   "url": "https://unicri.org/advanced-education-artificial-intelligence-ai-ethics-human-rights-2026",
-   "city": "Rome and online",
-   "country": "Italy",
-   "region": "Europe",
-   "format": "hybrid",
-   "organiser": "UNICRI",
-   "note": "UN institute's advanced course on responsible AI.",
-   "project": "45",
-   "project_name": "AI Ethics & Safety",
-   "india": false,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
   {
    "start": "2026-12-17",
    "end": "2026-12-19",
