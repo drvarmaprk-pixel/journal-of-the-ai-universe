@@ -1,68 +1,8 @@
 {
  "week": "2026-10-19",
- "count": 7,
+ "count": 3,
  "curated_by": "Dr.P.R.K.Varma",
  "events": [
-  {
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "dates": "17–19 Dec 2026",
-   "name": "AIFB 2026 – AI for Forensics and Biometrics",
-   "url": "https://aifb2026.iitdh.ac.in/",
-   "city": "Dharwad (IIT Dharwad)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "IIT Dharwad",
-   "note": "Biometrics, deepfake and media forensics, AI-assisted investigation.",
-   "project": "06",
-   "project_name": "AI Law & Investigation",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "dates": "17–19 Dec 2026",
-   "name": "IEEE ICRM 2026 – Robotics and Mechatronics",
-   "url": "https://www.amrita.edu/events/icrm/",
-   "city": "Amritapuri, Kerala",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "Amrita Vishwa Vidyapeetham",
-   "note": "2nd IEEE International Conference on Robotics and Mechatronics.",
-   "project": "11",
-   "project_name": "AI Robotics",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "dates": "17–19 Dec 2026",
-   "name": "SPELLL 2026 – Speech & Language Technologies for Low-Resource Languages",
-   "url": "https://spelll.org/",
-   "city": "Coimbatore (Amrita Vishwa Vidyapeetham) and hybrid",
-   "country": "India",
-   "region": "India",
-   "format": "hybrid",
-   "organiser": "Amrita Vishwa Vidyapeetham",
-   "note": "Language AI for low-resource languages.",
-   "project": "25",
-   "project_name": "AI Languages & Translation",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
   {
    "start": "2026-12-17",
    "end": "2026-12-20",
@@ -77,26 +17,6 @@
    "note": "1st edition, with an AI-Assisted Films category.",
    "project": "01",
    "project_name": "AI Filmmaking",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-18",
-   "end": "2026-12-19",
-   "dates": "18–19 Dec 2026",
-   "name": "SGCNSP 2026 – Signal Processing for Wireless Communication & Networking",
-   "url": "https://sgcnsp.com/",
-   "city": "Warangal (Vaagdevi Engineering College)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "SGCNSP",
-   "note": "Includes AI for wireless networking; papers due 15 Nov.",
-   "project": "40",
-   "project_name": "AI Telecom & Connectivity",
    "india": true,
    "cardiology": false,
    "months": [
