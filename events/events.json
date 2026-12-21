@@ -1,67 +1,6 @@
 {
  "week": "2026-10-19",
- "count": 3,
+ "count": 0,
  "curated_by": "Dr.P.R.K.Varma",
- "events": [
-  {
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "dates": "17–20 Dec 2026",
-   "name": "PIFFI 2026 – People's International Film Festival of India",
-   "url": "https://www.piffi.in/",
-   "city": "Bhopal",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "PIFFI",
-   "note": "1st edition, with an AI-Assisted Films category.",
-   "project": "01",
-   "project_name": "AI Filmmaking",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "dates": "18–20 Dec 2026",
-   "name": "IEEE INDICON 2026",
-   "url": "https://www.indicon2026.com/",
-   "city": "Chennai (Sri Sairam Engineering College)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "IEEE India Council",
-   "note": "Theme: Net-Zero Cyber-Physical Intelligence – AI, 6G & sustainable electronics.",
-   "project": "10",
-   "project_name": "AI Engineering",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  },
-  {
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "dates": "18–20 Dec 2026",
-   "name": "IndoML 2026",
-   "url": "https://indoml.in/",
-   "city": "Kolkata (IIT Kharagpur Kolkata Extension Centre)",
-   "country": "India",
-   "region": "India",
-   "format": "in-person",
-   "organiser": "IIT Kharagpur with BITS Pilani APPCAIR",
-   "note": "Machine-learning symposium; this year’s focus is responsible AI.",
-   "project": "30",
-   "project_name": "AI Research & Innovation",
-   "india": true,
-   "cardiology": false,
-   "months": [
-    "2026-12"
-   ]
-  }
- ]
+ "events": []
 }
