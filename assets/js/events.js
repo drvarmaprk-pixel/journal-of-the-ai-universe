@@ -37,7 +37,7 @@
       var ds=li.dataset, ok=ds.e>=today; if(ok) total++;
       if(ok&&words.length){var k=li._t;for(var i=0;i<words.length;i++){if(k.indexOf(words[i])<0){ok=false;break;}}}
       if(ok&&L){ok=L.charAt(0)==='r'?ds.r===L.slice(2):ds.c===L.slice(2);}
-      if(ok&&useP) ok=!!S[ds.p];                       // ANY selected project (OR); other filters AND
+      if(ok&&useP) ok=(ds.ps||ds.p).split(' ').some(function(p){return !!S[p];});                       // ANY selected project (OR); other filters AND
       if(ok&&F){ok=F==='in-person'?(ds.f==='in-person'||ds.f==='hybrid'):F==='online'?(ds.f==='online'||ds.f==='hybrid'):F==='online-only'?ds.f==='online':ds.f===F;}
       if(ok&&M) ok=(' '+ds.m+' ').indexOf(' '+M+' ')>=0;
       if(ok&&I) ok=ds['in']==='1';

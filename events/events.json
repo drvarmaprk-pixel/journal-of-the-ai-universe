@@ -1,6 +1,1933 @@
 {
- "week": "2026-10-19",
- "count": 0,
+ "week": "2026-12-28",
+ "count": 79,
  "curated_by": "Dr.P.R.K.Varma",
- "events": []
+ "events": [
+  {
+   "start": "2027-01-03",
+   "end": "2027-01-07",
+   "dates": "3–7 Jan 2027",
+   "name": "PSB 2027 – Pacific Symposium on Biocomputing",
+   "url": "https://psb.stanford.edu/",
+   "city": "Big Island, Hawaii, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "Pacific Symposium on Biocomputing",
+   "note": "",
+   "project": "32",
+   "projects": [
+    "32"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "dates": "4–8 Jan 2027",
+   "name": "WACV 2027 – IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "url": "https://wacv.thecvf.com/",
+   "city": "Buena Vista (Orlando area), Florida, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "IEEE Computer Society / Computer Vision Foundation",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-04",
+   "end": "2027-01-17",
+   "dates": "4–17 Jan 2027",
+   "name": "BNEW 2027 – Bangalore Neuromorphic Engineering Workshop",
+   "url": "https://bnewworkshop.com/",
+   "city": "Indian Institute of Science, Bengaluru, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Bangalore Neuromorphic Engineering Workshop (IISc)",
+   "note": "",
+   "project": "33",
+   "projects": [
+    "33",
+    "36"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "dates": "4–31 Jan 2027",
+   "name": "FrontierOR Challenge – Stage 1 qualification (agentic optimisation competition)",
+   "url": "https://frontieror-challenge.com/",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "FrontierOR with MIT",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-05",
+   "end": "2027-01-07",
+   "dates": "5–7 Jan 2027",
+   "name": "HI-AI 2027 – Healthcare Innovation and Artificial Intelligence",
+   "url": "https://hiai27.com/",
+   "city": "HMG Al Sahafa, Riyadh, Saudi Arabia",
+   "country": "Saudi Arabia",
+   "region": "Middle East",
+   "format": "in-person",
+   "organiser": "Dr. Sulaiman Al Habib Medical Group",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-05",
+   "end": "2027-01-08",
+   "dates": "5–8 Jan 2027",
+   "name": "MMM 2027 – 33rd International Conference on Multimedia Modeling",
+   "url": "https://www.mmm2027.net/",
+   "city": "Siem Reap, Cambodia",
+   "country": "Cambodia",
+   "region": "Asia-Pacific",
+   "format": "in-person",
+   "organiser": "MMM 2027 organising team",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-06",
+   "end": "2027-01-08",
+   "dates": "6–8 Jan 2027",
+   "name": "AI for Problem Solving – online winter school 2027",
+   "url": "https://www.c2d3.cam.ac.uk/events/ai-problem-solving-winter-2027",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "Cambridge Centre for Data-Driven Discovery (C2D3), University of Cambridge",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30",
+    "18"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "dates": "6–9 Jan 2027",
+   "name": "CES 2027",
+   "url": "https://www.ces.tech/",
+   "city": "Las Vegas, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "Consumer Technology Association",
+   "note": "",
+   "project": "47",
+   "projects": [
+    "47"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-07",
+   "end": "2027-01-08",
+   "dates": "7–8 Jan 2027",
+   "name": "QBI–TAU Symposium 2027 – Computational Biology, Drug Discovery and AI",
+   "url": "https://qbi.ucsf.edu/events/qbi-tau-symposium-2027",
+   "city": "UCSF, San Francisco, California, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "UCSF QBI and Tel Aviv University",
+   "note": "",
+   "project": "32",
+   "projects": [
+    "32"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-08",
+   "end": "2027-01-11",
+   "dates": "8–11 Jan 2027",
+   "name": "IEEE ICCE 2027 – International Conference on Consumer Electronics (human-centric AI theme)",
+   "url": "https://icce.org/2027/",
+   "city": "Las Vegas, Nevada, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "IEEE Consumer Technology Society",
+   "note": "",
+   "project": "41",
+   "projects": [
+    "41"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-08",
+   "end": "2027-01-12",
+   "dates": "8–12 Jan 2027",
+   "name": "JIFF 2027 – World AI Cinema Competition",
+   "url": "https://www.jiffindia.org/",
+   "city": "Jaipur, Rajasthan, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Jaipur International Film Festival",
+   "note": "",
+   "project": "01",
+   "projects": [
+    "01"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-10",
+   "end": "2027-01-12",
+   "dates": "10–12 Jan 2027",
+   "name": "NRF 2027 – Retail's Big Show",
+   "url": "https://nrfbigshow.nrf.com/",
+   "city": "Jacob K. Javits Convention Center, New York, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "National Retail Federation",
+   "note": "",
+   "project": "07",
+   "projects": [
+    "07"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "dates": "11–15 Jan 2027",
+   "name": "NLDL 2027 – Northern Lights Deep Learning Conference and Winter School",
+   "url": "https://www.nldl.org/",
+   "city": "Tromsø, Norway",
+   "country": "Norway",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Northern Lights Deep Learning Conference (NLDL)",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-12",
+   "end": "2027-01-13",
+   "dates": "12–13 Jan 2027",
+   "name": "Enterprise AI Security & Governance Summit 2027",
+   "url": "https://summits.brighttalk.com/summit/8290/",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "BrightTALK",
+   "note": "",
+   "project": "42",
+   "projects": [
+    "42",
+    "43"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-12",
+   "end": "2027-01-29",
+   "dates": "12–29 Jan 2027",
+   "name": "GreenMind Sustainable AI Hackathon 2.0",
+   "url": "https://greencomputingfoundation.org/greenmind-hackathon/",
+   "city": "Online stages; finale in Bengaluru, India",
+   "country": "India",
+   "region": "India",
+   "format": "hybrid",
+   "organiser": "Green Computing Foundation",
+   "note": "",
+   "project": "34",
+   "projects": [
+    "34"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "dates": "14 Jan 2027",
+   "name": "IEA Webinar – AI for Energy Technology Classification",
+   "url": "https://www.iea.org/events",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "International Energy Agency (IEA)",
+   "note": "",
+   "project": "12",
+   "projects": [
+    "12"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-15",
+   "end": "2027-01-16",
+   "dates": "15–16 Jan 2027",
+   "name": "27th Annual San Diego Heart Failure Winter Symposium",
+   "url": "https://sandiegoheartfailure.com/info_1.html",
+   "city": "San Diego, California, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "San Diego Heart Failure Winter Symposium",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": true,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "dates": "15–17 Jan 2027",
+   "name": "Middle East Heart Failure Conference 2027 (MEHFC)",
+   "url": "https://www.me-heartfailure.com/",
+   "city": "Raffles, Dubai, UAE",
+   "country": "United Arab Emirates",
+   "region": "Middle East",
+   "format": "in-person",
+   "organiser": "MEHFC organising committee",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": true,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "dates": "19 Jan 2027",
+   "name": "Davos Superintelligence Summit 2027",
+   "url": "https://www.davossummit.ai/",
+   "city": "Grandhotel Belvedere, Davos, Switzerland",
+   "country": "Switzerland",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Davos Superintelligence Summit",
+   "note": "",
+   "project": "48",
+   "projects": [
+    "48",
+    "11",
+    "45"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "dates": "20 Jan 2027",
+   "name": "AI.health 2027 – The AI HealthTech Summit",
+   "url": "https://aihealthsummit.net/",
+   "city": "David InterContinental, Tel Aviv, Israel",
+   "country": "Israel",
+   "region": "Middle East",
+   "format": "in-person",
+   "organiser": "Clalit Innovation (Clalit Health Services)",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "dates": "20 Jan 2027",
+   "name": "Davos AI Summit 2027 – Imagination in Action (10th edition)",
+   "url": "https://imaginationinaction.co/2701davos/main",
+   "city": "The Dome, Davos, Switzerland",
+   "country": "Switzerland",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Imagination in Action",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-21",
+   "dates": "20–21 Jan 2027",
+   "name": "Advanced Humanoid Forum 2027 – humanoid robots and physical AI",
+   "url": "https://advancedhumanoidforum.com/",
+   "city": "Midnightbazar, Munich, Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Advanced Humanoid Forum (Ulrich Möller)",
+   "note": "",
+   "project": "11",
+   "projects": [
+    "11"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-21",
+   "dates": "20–21 Jan 2027",
+   "name": "AI for Communications – virtual conference (ALI Conferences)",
+   "url": "https://www.aliconferences.com/events/ai-for-communications-virtual-conference/",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "ALI Conferences",
+   "note": "",
+   "project": "28",
+   "projects": [
+    "28"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-22",
+   "dates": "20–22 Jan 2027",
+   "name": "AI-Augmented Maker Hackathon (MIT CSAIL IAP 2027)",
+   "url": "https://hcie.csail.mit.edu/ai-maker-hackathon/",
+   "city": "MIT CSAIL Stata Center, Cambridge, Massachusetts, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "MIT CSAIL HCI Engineering Group",
+   "note": "",
+   "project": "10",
+   "projects": [
+    "10",
+    "14"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-22",
+   "dates": "20–22 Jan 2027",
+   "name": "Bett UK 2027",
+   "url": "https://uk.bettshow.com/",
+   "city": "ExCeL London, UK",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Bett",
+   "note": "",
+   "project": "18",
+   "projects": [
+    "18"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-22",
+   "dates": "20–22 Jan 2027",
+   "name": "Quantum Winter School 2027 – Quantum Research in the Age of AI",
+   "url": "https://www.ipam.ucla.edu/programs/special-events-and-conferences/quantum-winter-school-2027-quantum-research-in-the-age-of-ai/",
+   "city": "IPAM, UCLA, Los Angeles, California, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "CIQC, IPAM (UCLA) and QCSA",
+   "note": "",
+   "project": "35",
+   "projects": [
+    "35",
+    "30"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "dates": "21 Jan 2027",
+   "name": "AWS AI Conclave Bengaluru 2027",
+   "url": "https://aws.amazon.com/events/ai_conclave/",
+   "city": "Sheraton Grand Bengaluru Whitefield, Bengaluru, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Amazon Web Services (AWS)",
+   "note": "",
+   "project": "39",
+   "projects": [
+    "39",
+    "37",
+    "38"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "dates": "21 Jan 2027",
+   "name": "National AI in Health Innovation Symposium",
+   "url": "https://responsibleai.arizona.edu/news-events/national-ai-health-innovation-symposium",
+   "city": "Tucson, Arizona, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "University of Arizona Office of Responsible AI",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "dates": "21 Jan 2027",
+   "name": "UNIDIR side event – The AI revolution in cybersecurity and international security",
+   "url": "https://unidir.org/event/the-ai-revolution-in-cybersecurity-and-international-security/",
+   "city": "House of Switzerland, Davos, Switzerland",
+   "country": "Switzerland",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "UNIDIR",
+   "note": "",
+   "project": "03",
+   "projects": [
+    "03",
+    "42"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "dates": "22–23 Jan 2027",
+   "name": "Davos Catalyst AI Summit 2027",
+   "url": "https://davoscatalyst.com/",
+   "city": "Rätia Center, Davos, Switzerland",
+   "country": "Switzerland",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Davos Catalyst",
+   "note": "",
+   "project": "47",
+   "projects": [
+    "47"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "dates": "23–24 Jan 2027",
+   "name": "AIHC 2027 – International Conference on AI in Healthcare",
+   "url": "https://aihc.sithyd.edu.in/",
+   "city": "Symbiosis Institute of Technology, Hyderabad, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Symbiosis Institute of Technology Hyderabad",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-23",
+   "end": "2027-01-25",
+   "dates": "23–25 Jan 2027",
+   "name": "Beyond the Prompt 2027 – free 48-hour online AI and automation hackathon",
+   "url": "https://www.fundexglobal.vc/hackathon",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "Fund'ex",
+   "note": "",
+   "project": "47",
+   "projects": [
+    "47"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-25",
+   "end": "2027-01-28",
+   "dates": "25–28 Jan 2027",
+   "name": "World Health Expo Dubai 2027 (WHX Dubai, formerly Arab Health)",
+   "url": "https://www.worldhealthexpo.com/events/healthcare/dubai/",
+   "city": "Dubai Exhibition Centre and DWTC, Dubai, UAE",
+   "country": "United Arab Emirates",
+   "region": "Middle East",
+   "format": "in-person",
+   "organiser": "Informa Markets",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "dates": "26 Jan 2027",
+   "name": "Global AI Conference Copenhagen 2027 – AI agents developer conference",
+   "url": "https://conference.globalai.community/copenhagen",
+   "city": "CodeNode Nordhavn, Copenhagen, Denmark",
+   "country": "Denmark",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Global AI Community / Global AI Academy Copenhagen",
+   "note": "",
+   "project": "38",
+   "projects": [
+    "38",
+    "37"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-27",
+   "dates": "26–27 Jan 2027",
+   "name": "Autonomous Finance Digital Summit 2027",
+   "url": "https://www.ssonetwork.com/events-autonomous-finance-virtual-summit-2027",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "SSON (Shared Services & Outsourcing Network)",
+   "note": "",
+   "project": "05",
+   "projects": [
+    "05"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-28",
+   "dates": "26–28 Jan 2027",
+   "name": "AI Symposium 2027 (AI Huntsville)",
+   "url": "https://aihuntsville.org/ai-symposium/",
+   "city": "U.S. Space and Rocket Center, Huntsville, Alabama, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "AI Huntsville",
+   "note": "",
+   "project": "31",
+   "projects": [
+    "31",
+    "30"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "dates": "27–28 Jan 2027",
+   "name": "Computing Life: Supercomputing and AI for Biology (EU–Japan Symposium)",
+   "url": "https://computing-life.github.io/eu-japan-symposium-2027/index.html",
+   "city": "The University of Tokyo, Tokyo, Japan (and Online)",
+   "country": "Japan",
+   "region": "Asia-Pacific",
+   "format": "hybrid",
+   "organiser": "EU–Japan Computing Life Symposium",
+   "note": "",
+   "project": "32",
+   "projects": [
+    "32",
+    "39"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "dates": "27–28 Jan 2027",
+   "name": "Converge & Cortex Symphony 2027 – Network & AI Security",
+   "url": "https://www.paloaltonetworks.com/converge-symphony-2027",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "Palo Alto Networks",
+   "note": "",
+   "project": "42",
+   "projects": [
+    "42"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "dates": "28–29 Jan 2027",
+   "name": "46th Annual Congress of the Belgian Society of Cardiology (BSC 2027)",
+   "url": "https://www.bscardio.be/event/bsc-congress-2027-36/page/home-v2-bsc-congress-2026-t1781612658",
+   "city": "Brussels Expo, Brussels, Belgium",
+   "country": "Belgium",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Belgian Society of Cardiology",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": true,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-30",
+   "dates": "28–30 Jan 2027",
+   "name": "Campus 54 – global virtual AI summit with African students",
+   "url": "https://campus54.nskai.org/",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "NSK AI",
+   "note": "",
+   "project": "18",
+   "projects": [
+    "18"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-31",
+   "dates": "28–31 Jan 2027",
+   "name": "63rd STS Annual Meeting (Society of Thoracic Surgeons)",
+   "url": "https://www.sts.org/calendar-of-events/63rd-sts-annual-meeting",
+   "city": "San Diego Convention Center, San Diego, California, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "Society of Thoracic Surgeons",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-31",
+   "dates": "28–31 Jan 2027",
+   "name": "India Energy Week 2027",
+   "url": "https://www.indiaenergyweek.com/",
+   "city": "New Town Convention Centre, Kolkata, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Federation of Indian Petroleum Industry (FIPI)",
+   "note": "",
+   "project": "12",
+   "projects": [
+    "12"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "dates": "29–30 Jan 2027",
+   "name": "IC4AI 2027 – International Conference on Advances, Architectures, Algorithms and Applications for AI",
+   "url": "https://www.ic4ai.in/",
+   "city": "VIT-AP University, Amaravati, Andhra Pradesh, India (hybrid)",
+   "country": "India",
+   "region": "India",
+   "format": "hybrid",
+   "organiser": "VIT-AP University",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "dates": "29–30 Jan 2027",
+   "name": "IIIT Allahabad International Workshop on Digital Marketing, AI and Emerging Technologies",
+   "url": "https://www.iiita.ac.in/international-workshop-digital-marketing-innovation-ai-emerging-technologies-and-digital",
+   "city": "IIIT Allahabad, Prayagraj, Uttar Pradesh, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Department of Management Studies, IIIT Allahabad",
+   "note": "",
+   "project": "28",
+   "projects": [
+    "28"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "dates": "29–30 Jan 2027",
+   "name": "KI in der Medizin 2027 – AI in Medicine symposium",
+   "url": "https://www.uni-saarland.de/aktuell/ki-in-der-medizin-2027-52635.html",
+   "city": "Campus Homburg, Saarland University, Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Saarland University",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "dates": "30 Jan 2027",
+   "name": "Sustainable AI India Summit 2027",
+   "url": "https://greencomputingfoundation.org/sustainable-ai-india-summit/",
+   "city": "Bengaluru, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Green Computing Foundation",
+   "note": "",
+   "project": "34",
+   "projects": [
+    "34"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "dates": "30–31 Jan 2027",
+   "name": "FOSDEM 2027",
+   "url": "https://fosdem.org/2027/",
+   "city": "ULB Solbosch Campus, Brussels, Belgium",
+   "country": "Belgium",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "FOSDEM",
+   "note": "",
+   "project": "38",
+   "projects": [
+    "38"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-01-31",
+   "end": "2027-02-03",
+   "dates": "31 Jan – 3 Feb 2027",
+   "name": "Web Summit Qatar 2027 – AI Summit",
+   "url": "https://qatar.websummit.com/tracks/ai-summit",
+   "city": "Doha, Qatar",
+   "country": "Qatar",
+   "region": "Middle East",
+   "format": "in-person",
+   "organiser": "Web Summit",
+   "note": "",
+   "project": "47",
+   "projects": [
+    "47",
+    "30",
+    "37"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-01",
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "dates": "2 Feb 2027",
+   "name": "AI 2027 in Media & Publishing",
+   "url": "https://www.mediafederatie.nl/agenda/event-ai-2027-in-media-and-publishing",
+   "city": "Meervaart Theater, Amsterdam, Netherlands",
+   "country": "Netherlands",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Mediafederatie",
+   "note": "",
+   "project": "08",
+   "projects": [
+    "08"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "dates": "2 Feb 2027",
+   "name": "Cisco AI Summit 2027 (by invitation)",
+   "url": "https://www.ciscoaisummit.com/",
+   "city": "The St. Regis, San Francisco, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "Cisco",
+   "note": "",
+   "project": "47",
+   "projects": [
+    "47"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-03",
+   "end": "2027-02-04",
+   "dates": "3–4 Feb 2027",
+   "name": "Health AI Australia 2027 (2nd Annual)",
+   "url": "https://www.australia.health-ai-summit.com/",
+   "city": "Melbourne, Victoria, Australia",
+   "country": "Australia",
+   "region": "Asia-Pacific",
+   "format": "in-person",
+   "organiser": "Health AI Australia",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-04",
+   "end": "2027-02-06",
+   "dates": "4–6 Feb 2027",
+   "name": "AFS 2027 – 32nd Annual International AF Symposium (atrial fibrillation)",
+   "url": "https://www.afsymposium.com/",
+   "city": "Omni Boston Hotel at the Seaport, Boston, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "AF Symposium",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "dates": "5–7 Feb 2027",
+   "name": "FinVision AI Summit 2027 (2nd Edition)",
+   "url": "https://finvision.techdisruptormedia.com/",
+   "city": "Lucknow, Uttar Pradesh, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Tech Disruptor Media",
+   "note": "",
+   "project": "05",
+   "projects": [
+    "05"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "dates": "6 Feb 2027",
+   "name": "WAIFF Abidjan 2027 – World AI Film Festival",
+   "url": "https://worldaifilmfestival.com/",
+   "city": "Abidjan, Côte d'Ivoire",
+   "country": "Côte d'Ivoire",
+   "region": "Africa",
+   "format": "in-person",
+   "organiser": "World AI Film Festival (WAIFF)",
+   "note": "",
+   "project": "01",
+   "projects": [
+    "01"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-08",
+   "end": "2027-02-10",
+   "dates": "8–10 Feb 2027",
+   "name": "LA Sync Summit and AI + Sync Symposium 2027",
+   "url": "https://syncsummit.com/aila/",
+   "city": "Los Angeles, California, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "SyncSummit",
+   "note": "",
+   "project": "23",
+   "projects": [
+    "23"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-08",
+   "end": "2027-02-11",
+   "dates": "8–11 Feb 2027",
+   "name": "IUI 2027 – ACM Conference on Intelligent User Interfaces",
+   "url": "https://iui.acm.org/2027/",
+   "city": "Helsinki Congress Paasitorni, Helsinki, Finland",
+   "country": "Finland",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "ACM SIGCHI / SIGAI",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "dates": "8–12 Feb 2027",
+   "name": "Aero India 2027",
+   "url": "https://aeroindia.gov.in/",
+   "city": "Air Force Station Yelahanka, Bengaluru, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Department of Defence Production, Ministry of Defence, India",
+   "note": "",
+   "project": "03",
+   "projects": [
+    "03",
+    "31"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-09",
+   "end": "2027-02-11",
+   "dates": "9–11 Feb 2027",
+   "name": "DeveloperWeek 2027",
+   "url": "https://www.developerweek.com/",
+   "city": "Santa Clara, California, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "DevNetwork",
+   "note": "",
+   "project": "38",
+   "projects": [
+    "38",
+    "37"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-09",
+   "end": "2027-02-24",
+   "dates": "9–24 Feb 2027",
+   "name": "GatherVerse AI Summit 2027 (5th edition)",
+   "url": "https://gatherverse.org/ai2027/",
+   "city": "Online",
+   "country": "",
+   "region": "",
+   "format": "online",
+   "organiser": "GatherVerse",
+   "note": "",
+   "project": "44",
+   "projects": [
+    "44"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "dates": "10 Feb 2027",
+   "name": "Urban AI Summit 2027, Bengaluru",
+   "url": "https://events.eletsonline.com/urban-ai-summit/",
+   "city": "Bengaluru, Karnataka, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Elets Technomedia & Bengaluru East City Corporation",
+   "note": "",
+   "project": "46",
+   "projects": [
+    "46",
+    "43"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-10",
+   "end": "2027-02-11",
+   "dates": "10–11 Feb 2027",
+   "name": "World AI Cannes Festival 2027 (WAICF)",
+   "url": "https://waicf.com/",
+   "city": "Palais des Festivals et des Congrès, Cannes, France",
+   "country": "France",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Informa",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30",
+    "47"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-10",
+   "end": "2027-02-12",
+   "dates": "10–12 Feb 2027",
+   "name": "ARCI 2027 – 7th IFSA Winter Conference on Automation, Robotics & Communications for Industry",
+   "url": "https://www.arci-conference.com/",
+   "city": "Geneva, Switzerland",
+   "country": "Switzerland",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "International Frequency Sensor Association (IFSA)",
+   "note": "",
+   "project": "11",
+   "projects": [
+    "11",
+    "14",
+    "40"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "dates": "11 Feb 2027",
+   "name": "AI Hot 100 Summit London 2027",
+   "url": "https://www.aihot100summit.com/europe",
+   "city": "1 Basinghall Avenue, London, UK",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "The AI Hot 100 Summit",
+   "note": "",
+   "project": "47",
+   "projects": [
+    "47",
+    "43"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-11",
+   "end": "2027-02-13",
+   "dates": "11–13 Feb 2027",
+   "name": "IACS India International Conference 2027 – International Academy of Cardiovascular Sciences, India Section",
+   "url": "https://www.gla.ac.in/event/iacs-india-international-conference-2027",
+   "city": "GLA University, Mathura, Uttar Pradesh, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "International Academy of Cardiovascular Sciences (IACS) – India Section, hosted by GLA University",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": true,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "dates": "12 Feb 2027",
+   "name": "UC AI and Health Conference 2027",
+   "url": "https://ai.universityofcalifornia.edu/ai-conference-series/ai-and-health-conference.html",
+   "city": "Mission Bay Conference Center, UCSF, San Francisco, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "University of California (UCSF and UC Berkeley)",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-14",
+   "end": "2027-02-18",
+   "dates": "14–18 Feb 2027",
+   "name": "IEEE ISSCC 2027 – International Solid-State Circuits Conference",
+   "url": "https://www.isscc.org/",
+   "city": "San Francisco Marriott Marquis, San Francisco, California, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "IEEE Solid-State Circuits Society",
+   "note": "",
+   "project": "36",
+   "projects": [
+    "36",
+    "39"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-15",
+   "end": "2027-02-18",
+   "dates": "15–18 Feb 2027",
+   "name": "India AI Fest 2027 – AI conference, expo, hackathons and India AI Awards",
+   "url": "https://www.indiaaifest.com/",
+   "city": "Bengaluru, Karnataka, India",
+   "country": "India",
+   "region": "India",
+   "format": "in-person",
+   "organiser": "Internet and Mobile Association of India (IAMAI)",
+   "note": "",
+   "project": "47",
+   "projects": [
+    "47",
+    "30"
+   ],
+   "project_name": "",
+   "india": true,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "dates": "15–19 Feb 2027",
+   "name": "WSDM 2027 – ACM International Conference on Web Search and Data Mining",
+   "url": "https://www.wsdm-conference.org/2027/",
+   "city": "Cordis, Hong Kong",
+   "country": "Hong Kong",
+   "region": "Asia-Pacific",
+   "format": "in-person",
+   "organiser": "ACM SIGIR / SIGKDD / SIGWEB",
+   "note": "",
+   "project": "37",
+   "projects": [
+    "37",
+    "30"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-16",
+   "end": "2027-02-23",
+   "dates": "16–23 Feb 2027",
+   "name": "AAAI-27 – 41st Annual AAAI Conference on Artificial Intelligence",
+   "url": "https://aaai.org/conference/aaai/aaai-27/",
+   "city": "Montréal, Quebec, Canada",
+   "country": "Canada",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "AAAI",
+   "note": "",
+   "project": "30",
+   "projects": [
+    "30",
+    "37",
+    "48"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-17",
+   "end": "2027-02-19",
+   "dates": "17–19 Feb 2027",
+   "name": "AI Engineer Europe 2027",
+   "url": "https://ai.engineer/europe/2027",
+   "city": "ExCeL London, UK",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "AI Engineer",
+   "note": "",
+   "project": "38",
+   "projects": [
+    "38",
+    "37"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-17",
+   "end": "2027-02-20",
+   "dates": "17–20 Feb 2027",
+   "name": "SCMR 2027 – 30th Annual Scientific Sessions of the Society for Cardiovascular Magnetic Resonance",
+   "url": "https://scmr.org/",
+   "city": "Rome, Italy",
+   "country": "Italy",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "Society for Cardiovascular Magnetic Resonance (SCMR)",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": true,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-18",
+   "end": "2027-02-20",
+   "dates": "18–20 Feb 2027",
+   "name": "EAPCI 2027 – Interventional Cardiology Congress",
+   "url": "https://www.escardio.org/events/congresses/eapci-congress/",
+   "city": "Milan, Italy",
+   "country": "Italy",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "European Association of Percutaneous Cardiovascular Interventions (ESC)",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": true,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "dates": "19–21 Feb 2027",
+   "name": "PCR Tokyo Valves 2027",
+   "url": "https://www.pcronline.com/Courses/PCR-Tokyo-Valves",
+   "city": "Toranomon Hills Forum, Tokyo, Japan",
+   "country": "Japan",
+   "region": "Asia-Pacific",
+   "format": "in-person",
+   "organiser": "PCR (Europa Group)",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-20",
+   "end": "2027-02-26",
+   "dates": "20–26 Feb 2027",
+   "name": "QIP 2027 – 30th Conference on Quantum Information Processing",
+   "url": "https://qipconference.org/2027/",
+   "city": "University Cultural Centre, Singapore",
+   "country": "Singapore",
+   "region": "Asia-Pacific",
+   "format": "in-person",
+   "organiser": "Centre for Quantum Technologies, National University of Singapore",
+   "note": "",
+   "project": "35",
+   "projects": [
+    "35"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-22",
+   "end": "2027-02-24",
+   "dates": "22–24 Feb 2027",
+   "name": "THT 2027 – Transcatheter Heart Therapies / heart failure therapies meeting",
+   "url": "https://www.thtmeeting.com/about-tht",
+   "city": "Boston, Massachusetts, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "Cardiovascular Research Foundation (CRF)",
+   "note": "",
+   "project": "04",
+   "projects": [
+    "04"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": true,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-24",
+   "end": "2027-02-25",
+   "dates": "24–25 Feb 2027",
+   "name": "AI Safety & Trust Summit 2027",
+   "url": "https://www.aisafetytrustsummit.com/",
+   "city": "DoubleTree by Hilton London Tower of London, London, UK",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "format": "in-person",
+   "organiser": "AI Safety & Trust Summit",
+   "note": "",
+   "project": "45",
+   "projects": [
+    "45"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "dates": "25 Feb 2027",
+   "name": "GeekWire AI Summit 2027",
+   "url": "https://www.geekwire.com/2027-geekwire-ai-summit/",
+   "city": "Block 41, Seattle, Washington, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "GeekWire",
+   "note": "",
+   "project": "47",
+   "projects": [
+    "47"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-25",
+   "end": "2027-02-26",
+   "dates": "25–26 Feb 2027",
+   "name": "MIT Sloan Sports Analytics Conference 2027 (SSAC27)",
+   "url": "https://www.sloansportsconference.com/",
+   "city": "Thomas M. Menino Convention and Exhibition Center, Boston, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "MIT Sloan Sports Analytics Conference",
+   "note": "",
+   "project": "20",
+   "projects": [
+    "20"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  },
+  {
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "dates": "26 Feb 2027",
+   "name": "Wharton Accountable AI Research Conference 2027",
+   "url": "https://ai-analytics.wharton.upenn.edu/wharton-accountable-ai-lab/2027-accountable-ai-research-conference/",
+   "city": "Jon M. Huntsman Hall, Wharton School, Philadelphia, USA",
+   "country": "United States",
+   "region": "North America",
+   "format": "in-person",
+   "organiser": "Wharton Accountable AI Lab",
+   "note": "",
+   "project": "43",
+   "projects": [
+    "43",
+    "45"
+   ],
+   "project_name": "",
+   "india": false,
+   "cardiology": false,
+   "months": [
+    "2027-02"
+   ],
+   "curated_source": true
+  }
+ ]
 }
